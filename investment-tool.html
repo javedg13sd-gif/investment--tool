@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="ur">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Investment Calculator</title>
+<style>
+  body {
+    font-family: 'Noto Nastaliq Urdu', sans-serif;
+    background: #f5f7fa;
+    color: #333;
+    text-align: center;
+    margin: 50px;
+  }
+  .container {
+    background: white;
+    border-radius: 15px;
+    padding: 30px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    max-width: 400px;
+    margin: auto;
+  }
+  input, button {
+    width: 90%;
+    padding: 10px;
+    margin: 8px 0;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+  }
+  button {
+    background: #2d89ef;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+  }
+  button:hover {
+    background: #1e5bb8;
+  }
+  h2 { color: #2d89ef; }
+</style>
+</head>
+<body>
+
+<div class="container">
+  <h2>Investment Calculator</h2>
+  <input type="number" id="amount" placeholder="ابتدائی رقم (Rs)">
+  <input type="number" id="rate" placeholder="سالانہ منافع %">
+  <input type="number" id="years" placeholder="کتنے سال کے لیے">
+  <button onclick="calculate()">حساب لگائیں</button>
+  <h3 id="result"></h3>
+</div>
+
+<script>
+function calculate() {
+  let p = parseFloat(document.getElementById('amount').value);
+  let r = parseFloat(document.getElementById('rate').value) / 100;
+  let t = parseFloat(document.getElementById('years').value);
+  
+  if(isNaN(p) || isNaN(r) || isNaN(t)){
+    document.getElementById('result').innerText = "براہ کرم تمام فیلڈز بھریں!";
+    return;
+  }
+
+  let total = p * Math.pow((1 + r), t);
+  let profit = total - p;
+
+  document.getElementById('result').innerText =
+    `آپ کا منافع تقریباً Rs ${profit.toFixed(2)} ہوگا، اور کل رقم Rs ${total.toFixed(2)} ہوگی۔`;
+}
+</script>
+
+</body>
+</html><!DOCTYPE html>
+<html lang="ur">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Investment Calculator</title>
+<style>
+  body {
+    font-family: 'Noto Nastaliq Urdu', sans-serif;
+    background: #f5f7fa;
+    color: #333;
+    text-align: center;
+    margin: 50px;
+  }
+  .container {
+    background: white;
+    border-radius: 15px;
+    padding: 30px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    max-width: 400px;
+    margin: auto;
+  }
+  input, button {
+    width: 90%;
+    padding: 10px;
+    margin: 8px 0;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+  }
+  button {
+    background: #2d89ef;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+  }
+  button:hover {
+    background: #1e5bb8;
+  }
+  h2 { color: #2d89ef; }
+</style>
+</head>
+<body>
+
+<div class="container">
+  <h2>Investment Calculator</h2>
+  <input type="number" id="amount" placeholder="ابتدائی رقم (Rs)">
+  <input type="number" id="rate" placeholder="سالانہ منافع %">
+  <input type="number" id="years" placeholder="کتنے سال کے لیے">
+  <button onclick="calculate()">حساب لگائیں</button>
+  <h3 id="result"></h3>
+</div>
+
+<script>
+function calculate() {
+  let p = parseFloat(document.getElementById('amount').value);
+  let r = parseFloat(document.getElementById('rate').value) / 100;
+  let t = parseFloat(document.getElementById('years').value);
+  
+  if(isNaN(p) || isNaN(r) || isNaN(t)){
+    document.getElementById('result').innerText = "براہ کرم تمام فیلڈز بھریں!";
+    return;
+  }
+
+  let total = p * Math.pow((1 + r), t);
+  let profit = total - p;
+
+  document.getElementById('result').innerText =
+    `آپ کا منافع تقریباً Rs ${profit.toFixed(2)} ہوگا، اور کل رقم Rs ${total.toFixed(2)} ہوگی۔`;
+}
+</script>
+
+</body>
+</html><!DOCTYPE html>
+<html lang="ur">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Investment Calculator</title>
+<style>
+  body {
+    font-family: 'Noto Nastaliq Urdu', sans-serif;
+    background: #f5f7fa;
+    color: #333;
+    text-align: center;
+    margin: 50px;
+  }
+  .container {
+    background: white;
+    border-radius: 15px;
+    padding: 30px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    max-width: 400px;
+    margin: auto;
+  }
+  input, button {
+    width: 90%;
+    padding: 10px;
+    margin: 8px 0;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+  }
+  button {
+    background: #2d89ef;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+  }
+  button:hover {
+    background: #1e5bb8;
+  }
+  h2 { color: #2d89ef; }
+</style>
+</head>
+<body>
+
+<div class="container">
+  <h2>Investment Calculator</h2>
+  <input type="number" id="amount" placeholder="ابتدائی رقم (Rs)">
+  <input type="number" id="rate" placeholder="سالانہ منافع %">
+  <input type="number" id="years" placeholder="کتنے سال کے لیے">
+  <button onclick="calculate()">حساب لگائیں</button>
+  <h3 id="result"></h3>
+</div>
+
+<script>
+function calculate() {
+  let p = parseFloat(document.getElementById('amount').value);
+  let r = parseFloat(document.getElementById('rate').value) / 100;
+  let t = parseFloat(document.getElementById('years').value);
+  
+  if(isNaN(p) || isNaN(r) || isNaN(t)){
+    document.getElementById('result').innerText = "براہ کرم تمام فیلڈز بھریں!";
+    return;
+  }
+
+  let total = p * Math.pow((1 + r), t);
+  let profit = total - p;
+
+  document.getElementById('result').innerText =
+    `آپ کا منافع تقریباً Rs ${profit.toFixed(2)} ہوگا، اور کل رقم Rs ${total.toFixed(2)} ہوگی۔`;
+}
+</script>
+
+</body>
+</html><!DOCTYPE html>
+<html lang="ur">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Investment Calculator</title>
+<style>
+  body {
+    font-family: 'Noto Nastaliq Urdu', sans-serif;
+    background: #f5f7fa;
+    color: #333;
+    text-align: center;
+    margin: 50px;
+  }
+  .container {
+    background: white;
+    border-radius: 15px;
+    padding: 30px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    max-width: 400px;
+    margin: auto;
+  }
+  input, button {
+    width: 90%;
+    padding: 10px;
+    margin: 8px 0;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+  }
+  button {
+    background: #2d89ef;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+  }
+  button:hover {
+    background: #1e5bb8;
+  }
+  h2 { color: #2d89ef; }
+</style>
+</head>
+<body>
+
+<div class="container">
+  <h2>Investment Calculator</h2>
+  <input type="number" id="amount" placeholder="ابتدائی رقم (Rs)">
+  <input type="number" id="rate" placeholder="سالانہ منافع %">
+  <input type="number" id="years" placeholder="کتنے سال کے لیے">
+  <button onclick="calculate()">حساب لگائیں</button>
+  <h3 id="result"></h3>
+</div>
+
+<script>
+function calculate() {
+  let p = parseFloat(document.getElementById('amount').value);
+  let r = parseFloat(document.getElementById('rate').value) / 100;
+  let t = parseFloat(document.getElementById('years').value);
+  
+  if(isNaN(p) || isNaN(r) || isNaN(t)){
+    document.getElementById('result').innerText = "براہ کرم تمام فیلڈز بھریں!";
+    return;
+  }
+
+  let total = p * Math.pow((1 + r), t);
+  let profit = total - p;
+
+  document.getElementById('result').innerText =
+    `آپ کا منافع تقریباً Rs ${profit.toFixed(2)} ہوگا، اور کل رقم Rs ${total.toFixed(2)} ہوگی۔`;
+}
+</script>
+
+</body>
+</html><!DOCTYPE html>
+<html lang="ur">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Investment Calculator</title>
+<style>
+  body {
+    font-family: 'Noto Nastaliq Urdu', sans-serif;
+    background: #f5f7fa;
+    color: #333;
+    text-align: center;
+    margin: 50px;
+  }
+  .container {
+    background: white;
+    border-radius: 15px;
+    padding: 30px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    max-width: 400px;
+    margin: auto;
+  }
+  input, button {
+    width: 90%;
+    padding: 10px;
+    margin: 8px 0;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+  }
+  button {
+    background: #2d89ef;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+  }
+  button:hover {
+    background: #1e5bb8;
+  }
+  h2 { color: #2d89ef; }
+</style>
+</head>
+<body>
+
+<div class="container">
+  <h2>Investment Calculator</h2>
+  <input type="number" id="amount" placeholder="ابتدائی رقم (Rs)">
+  <input type="number" id="rate" placeholder="سالانہ منافع %">
+  <input type="number" id="years" placeholder="کتنے سال کے لیے">
+  <button onclick="calculate()">حساب لگائیں</button>
+  <h3 id="result"></h3>
+</div>
+
+<script>
+function calculate() {
+  let p = parseFloat(document.getElementById('amount').value);
+  let r = parseFloat(document.getElementById('rate').value) / 100;
+  let t = parseFloat(document.getElementById('years').value);
+  
+  if(isNaN(p) || isNaN(r) || isNaN(t)){
+    document.getElementById('result').innerText = "براہ کرم تمام فیلڈز بھریں!";
+    return;
+  }
+
+  let total = p * Math.pow((1 + r), t);
+  let profit = total - p;
+
+  document.getElementById('result').innerText =
+    `آپ کا منافع تقریباً Rs ${profit.toFixed(2)} ہوگا، اور کل رقم Rs ${total.toFixed(2)} ہوگی۔`;
+}
+</script>
+
+</body><body>
+  <div class="container">
+    <h2>سرمایہ کاری کیلکولیٹر</h2>
+    <input type="number" id="principal" placeholder="ابتدائی سرمایہ (روپے)" />
+    <input type="number" id="rate" placeholder="شرح منافع (% سالانہ)" />
+    <input type="number" id="years" placeholder="مدت (سال)" />
+    <button onclick="calculateInvestment()">حساب کریں</button>
+    <h3 id="result"></h3>
+  </div>
+
+  <script>
+    function calculateInvestment() {
+      const principal = parseFloat(document.getElementById('principal').value);
+      const rate = parseFloat(document.getElementById('rate').value) / 100;
+      const years = parseFloat(document.getElementById('years').value);
+      const result = document.getElementById('result');
+
+      if (isNaN(principal) || isNaN(rate) || isNaN(years)) {
+        result.innerText = "براہ کرم درست نمبر درج کریں۔";
+        return;
+      }
+
+      const amount = principal * Math.pow(1 + rate, years);
+      result.innerText = `کل رقم: ${amount.toFixed(2)} روپے`;
+    }
+  </script>
+</body><body>
+  <div class="container">
+    <h2>سرمایہ کاری کیلکولیٹر</h2>
+    <input type="number" id="principal" placeholder="ابتدائی سرمایہ (روپے)" />
+    <input type="number" id="rate" placeholder="شرح منافع (% سالانہ)" />
+    <input type="number" id="years" placeholder="مدت (سال)" />
+    <button onclick="calculateInvestment()">حساب کریں</button>
+    <h3 id="result"></h3>
+  </div>
+
+  <script>
+    function calculateInvestment() {
+      const principal = parseFloat(document.getElementById('principal').value);
+      const rate = parseFloat(document.getElementById('rate').value) / 100;
+      const years = parseFloat(document.getElementById('years').value);
+      const result = document.getElementById('result');
+
+      if (isNaN(principal) || isNaN(rate) || isNaN(years)) {
+        result.innerText = "براہ کرم درست نمبر درج کریں۔";
+        return;
+      }result.innerText = "براہ کرم درست نمبر درج کریں۔";
+
+      const amount = principal * Math.pow(1 + rate, years);
+      result.innerText = `کل رقم: ${amount.toFixed(2)} روپے`;
+    }
+  </script>
+</body><!DOCTYPE html>
+<html lang="ur">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Investment Calculator</title>
+<style>
+body {
+  font-family: 'Noto Nastaliq Urdu', sans-serif;
+  background: #f5f7fa;
+  color: #333;
+  text-align: center;
+  margin: 50px;
+}
+
+.container {
+  background: white;
+  border-radius: 15px;
+  padding: 30px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  max-width: 400px;
+  margin: auto;
+}
+
+input, button {
+  width: 90%;
+  padding: 10px;
+  margin: 8px 0;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+}
+
+button {
+  background: #2d89ef;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #1a6ed8;
+}
+</style>
+</head>
+
+<body>
+  <!-- 👇 یہاں سے نیا کوڈ شروع ہوگا -->
+  <div class="container">
+    <h2>سرمایہ کاری کیلکولیٹر</h2>
+    <input type="number" id="principal" placeholder="ابتدائی سرمایہ (روپے)" />
+    <input type="number" id="rate" placeholder="شرح منافع (% سالانہ)" />
+    <input type="number" id="years" placeholder="مدت (سال)" />
+    <button onclick="calculateInvestment()">حساب کریں</button>
+    <h3 id="result"></h3>
+  </div>
+
+  <script>
+    function calculateInvestment() {
+      const principal = parseFloat(document.getElementById('principal').value);
+      const rate = parseFloat(document.getElementById('rate').value) / 100;
+      const years = parseFloat(document.getElementById('years').value);
+      const result = document.getElementById('result');
+
+      if (isNaN(principal) || isNaN(rate) || isNaN(years)) {
+        result.innerText = "براہ کرم درست نمبر درج کریں۔";
+        return;
+      }
+
+      const amount = principal * Math.pow(1 + rate, years);
+      result.innerText = `کل رقم: ${amount.toFixed(2)} روپے`;
+    }
+  </script>
+  <!-- 👆 یہاں تک -->
+</body>
+</html>
+</html>
+<</body>
+</html>
+</html> </script>
+</body>
+</html></script>
+</body>
+</html></script>
+</body>
+</html></script>
+</body>
+</html>
